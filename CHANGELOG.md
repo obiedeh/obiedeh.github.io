@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- 2026-12-31: Courses page, `courses.html`: the landing page for course videos on YouTube. It lists the stages of the robotics and machine learning courses, marks the stages that have a published video and links to the channel. Each playlist link goes in when its playlist exists.
 - 2026-11-15: Two full build pages, `urban-edge-vision-analytics-full-build.html` and `physical-ai-safety-observability-full-build.html`, built on the open-core showcases: what the full build adds, the console and gate on video, the Cosmos 3 runs and their measured results, with no link to private source. Media under `assets/full-build/`. The `-pro.html` addresses the open-core READMEs link to now redirect to them.
 - 2026-11-15: Home page opening sentence corrected to "I design and build Physical AI and edge AI systems, and prove them on real robots and hardware." The earlier wording could be read as designing robots.
 - 2026-11-15: Home page opening paragraph states what he builds first: "I design and build Physical AI, robotics and edge AI systems, then prove them on real hardware."
